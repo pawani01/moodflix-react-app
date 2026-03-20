@@ -1,57 +1,79 @@
 # 🎬 Moodflix
 
-A sleek, responsive movie discovery app built with React, Vite, and Tailwind CSS. Powered by the TMDB API, Moodflix lets you search for movies you'll love — fast, elegant, and hassle-free.
-
-> ✨ Includes search tracking using Appwrite to log how often a movie is searched (for local insights).
+> Movie discovery web app with real-time search and trending recommendations.
 
 ---
 
-## 🚀 Features
+## 🎯 Overview
 
-- 🔍 **Instant Movie Search** — type and get results in real time with debounce
-- 🎥 **Popular Movies by Default** — shows trending picks when no search is active
-- 🧠 **Search Metrics** — logs search terms with count and movie poster to Appwrite backend
-- ⚡ **Vite + Tailwind** — fast dev environment and modern styling
-- 📱 **Mobile-first Design** — fully responsive layout
+A responsive web application that allows users to search movies and discover trending content using external APIs.
 
 ---
 
-## 📁 Folder Structure
+## 🚀 Demo
+
+🔗 View Project: https://github.com/pawani01/moodflix-react-app
 
 ---
 
-## 🛠️ Setup & Installation
+## 🛠️ Tech Stack
 
-1. **Clone the repo**
-   ```bash
-   git clone https://github.com/your-username/moodflix.git
-   cd moodflix
+* **Frontend:** React (Vite), Tailwind CSS
+* **Backend:** Appwrite
+* **API:** TMDB API
 
-   ```
-2. Install dependencies
+---
 
+## ✨ Features
+
+* 🔍 Instant movie search with debounce
+* 📈 Trending movie recommendations
+* ⚡ Fast and responsive UI
+* 📊 Search analytics using Appwrite
+
+---
+
+## 🧠 How It Works
+User Search Input
+   ↓
+Debounced API Call
+   ↓
+Fetch Data from TMDB API
+   ↓
+Store/Search Logs (Appwrite)
+   ↓
+Display Results
+
+
+---
+
+## 📊 Key Highlights
+
+* Optimized search using debounce
+* Integrated third-party API
+* Built modern UI with Tailwind CSS
+
+---
+
+## 🛠️ Run Locally
+git clone https://github.com/pawani01/moodflix-react-app.git
+cd moodflix-react-app
 npm install
-
-3. Configure environment variables
-   VITE_TMDB_API_KEY=your_tmdb_api_key
-   VITE_APPWRITE_PROJECT_ID=your_appwrite_project_id
-   VITE_APPWRITE_DATABASE_ID=your_appwrite_db_id
-   VITE_APPWRITE_COLLECTION_ID=your_appwrite_collection_id
-
-4. Start the development server
-
 npm run dev
 
-Powered By
-TMDB API — for movie data
+---
 
-Appwrite — for local backend analytics
+## 🔮 Future Improvements
 
-Tailwind CSS — utility-first styling
+* User authentication
+* Personalized recommendations
+* Watchlist feature
 
-React — UI and logic
+---
 
-Vite — dev server and build tool
+## 👩‍💻 Author
 
-Built by Naval Chawan
-Just a fun personal project to explore movie data + local analytics 📊
+**Pawani Yadav**
+
+* LinkedIn: https://linkedin.com/in/pawani-yadav-b44309279
+* GitHub: https://github.com/pawani01
